@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 Self-Hosted n8n + PostgreSQL + pgAdmin using Docker
 
 This project demonstrates how to set up a complete **local automation environment** using:
@@ -25,3 +26,7 @@ This project demonstrates how to set up a complete **local automation environmen
 - n8n
 - PostgreSQL
 - pgAdmin
+=======
+# n8n-docker-local-setup
+Clean local development stack with n8n (workflow automation), postgresSQL, and pgAdmin using docker compose. Zero cloud dependency.
+>>>>>>> bf82a92d819a01d71bdf62b183073061af303a6a
